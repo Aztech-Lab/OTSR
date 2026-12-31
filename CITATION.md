@@ -3,9 +3,8 @@
 OTSR implements the method of
 
 > Hao Wang, Ashish Bastola, Xin Li, Chaoyi Zhou, Xi Liu, Run Wang, Nanxiang Wang, Qian Jiang, Siyu Huang, Yalin Wang.
-> **[Efficient Gaussian Image Initialization with Optimal Transport](https://arxiv.org/abs/2612.44289).**
+> **[Efficient Gaussian Image Initialization with Optimal Transport](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html).**
 > Accepted to [AINIME (AI for Animation)](https://mv-lab.github.io/ainime/), workshop at [WACV 2027](https://wacv.thecvf.com/Conferences/2027). Pages 1878–1887.
-> [Proceedings](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html) · [arXiv:2612.44289](https://arxiv.org/abs/2612.44289)
 
 ```bibtex
 @InProceedings{Wang_2027_WACV,

@@ -7,17 +7,17 @@
 
 <br>
 
-### 📄&nbsp; [Efficient Gaussian Image Initialization with Optimal Transport](https://arxiv.org/abs/2612.44289)
+### 📄&nbsp; [Efficient Gaussian Image Initialization with Optimal Transport](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html)
 
 **Accepted to [AINIME](https://mv-lab.github.io/ainime/) at [WACV 2027](https://wacv.thecvf.com/Conferences/2027)**
 
 <sub>Hao Wang, Ashish Bastola, Xin Li, Chaoyi Zhou, Xi Liu, Run Wang, Nanxiang Wang, Qian Jiang, Siyu Huang, Yalin Wang</sub>
 
-[![Proceedings: CVF open access](https://img.shields.io/badge/proceedings-CVF%20open%20access-2f6f9f?style=flat-square)](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html) [![arXiv 2612.44289](https://img.shields.io/badge/arXiv-2612.44289-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44289) [![AINIME at WACV 2027](https://img.shields.io/badge/AINIME%20%40%20WACV%202027-accepted-b8793c?style=flat-square)](https://mv-lab.github.io/ainime/) [![Version 0.1.4](https://img.shields.io/badge/version-0.1.4-b8793c?style=flat-square)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-24261f?style=flat-square)](LICENSE) [![Runs on WebGPU](https://img.shields.io/badge/runs%20on-WebGPU-4f7a4a?style=flat-square)](https://www.w3.org/TR/webgpu/) [![Live app](https://img.shields.io/github/deployments/Aztech-Lab/OTSR/github-pages?style=flat-square&label=live%20app&color=b8793c)](https://aztech-lab.github.io/OTSR/) [![Last commit](https://img.shields.io/github/last-commit/Aztech-Lab/OTSR?style=flat-square&color=6f726a)](https://github.com/Aztech-Lab/OTSR/commits/main)
+[![Proceedings: CVF open access](https://img.shields.io/badge/proceedings-CVF%20open%20access-2f6f9f?style=flat-square)](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html) [![AINIME at WACV 2027](https://img.shields.io/badge/AINIME%20%40%20WACV%202027-accepted-b8793c?style=flat-square)](https://mv-lab.github.io/ainime/) [![Version 0.1.4](https://img.shields.io/badge/version-0.1.4-b8793c?style=flat-square)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-24261f?style=flat-square)](LICENSE) [![Runs on WebGPU](https://img.shields.io/badge/runs%20on-WebGPU-4f7a4a?style=flat-square)](https://www.w3.org/TR/webgpu/) [![Live app](https://img.shields.io/github/deployments/Aztech-Lab/OTSR/github-pages?style=flat-square&label=live%20app&color=b8793c)](https://aztech-lab.github.io/OTSR/) [![Last commit](https://img.shields.io/github/last-commit/Aztech-Lab/OTSR?style=flat-square&color=6f726a)](https://github.com/Aztech-Lab/OTSR/commits/main)
 
 ### [▶&nbsp; Open OTSR — aztech-lab.github.io/OTSR](https://aztech-lab.github.io/OTSR/)
 
-**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[Command line](docs/cli.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Paper](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html)** ([arXiv](https://arxiv.org/abs/2612.44289)) · **[Cite](#citation)**
+**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[Command line](docs/cli.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Paper](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html)** · **[Cite](#citation)**
 
 </div>
 
@@ -29,7 +29,7 @@ the export all run on your own GPU through [WebGPU](https://www.w3.org/TR/webgpu
 network weights. A 2048 × 2048 anime frame becomes 419 k Gaussians in about 6 s on an RTX 4090 and can then be viewed
 or exported at 2×, 4×, 8× … with edges as sharp as the original.
 
-The method is from our paper [*Efficient Gaussian Image Initialization with Optimal Transport*](https://arxiv.org/abs/2612.44289), accepted to
+The method is from our paper [*Efficient Gaussian Image Initialization with Optimal Transport*](https://openaccess.thecvf.com/content/WACV2027W/AINIME/html/Wang_Efficient_Gaussian_Image_Initialization_with_Optimal_Transport_WACVW_2027_paper.html), accepted to
 [AINIME](https://mv-lab.github.io/ainime/) at [WACV 2027](https://wacv.thecvf.com/Conferences/2027); this repository is its self-contained, browser-side implementation, by [Aztech Labs](https://github.com/Aztech-Lab).
 
 ## How it works
