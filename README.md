@@ -17,7 +17,7 @@
 
 ### [▶&nbsp; Open OTSR — aztech-lab.github.io/OTSR](https://aztech-lab.github.io/OTSR/)
 
-**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Paper](https://arxiv.org/abs/2612.44289)** · **[Cite](#citation)**
+**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[Command line](docs/cli.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Paper](https://arxiv.org/abs/2612.44289)** · **[Cite](#citation)**
 
 </div>
 
@@ -132,6 +132,24 @@ A 4× export of the 2048 × 2048 frame (8192 × 8192, with edges) takes 1.3 s. T
 are in [docs/performance.md](docs/performance.md); details of the app in [docs/getting-started.md](docs/getting-started.md);
 if WebGPU does not start, see [docs/troubleshooting.md](docs/troubleshooting.md) (dual-GPU laptops in particular).
 
+## From the terminal
+
+No browser, no window, no display: the same engine as a command, for servers, scripts and people who live in a shell.
+
+```bash
+git clone https://github.com/Aztech-Lab/OTSR.git && cd OTSR
+npm install && npm link                              # once; Node.js 22+ and a Vulkan / Metal / D3D12 driver
+
+otsr drawing.png -s 8 -o big.png                     # 8x, Standard tier
+otsr drawing.png -t turbo -s 2                       # quick; writes drawing_x2.png
+otsr drawing.png -o drawing.otsr                     # keep the model ...
+otsr drawing.otsr -s 16 -o huge.png                  # ... and render it at any size later
+magick photo.jpg png:- | otsr - -s 4 -o - > big.png  # pipes; messages go to stderr
+```
+
+It reads PNG and PNM, gives the same tiers and the same result as the app, and `otsr --help` lists the rest (more in
+[docs/cli.md](docs/cli.md)).
+
 ## Build on it
 
 There is nothing to download or install to use OTSR: [the page](https://aztech-lab.github.io/OTSR/) is the whole app. The
@@ -160,7 +178,7 @@ src/core/                 CPU-side model code: constants, OT initialisation math
 reference/otsr_ref/       Python reference implementation (PyTorch, dense, float64-capable)
 reference/upstream/       unmodified snapshot of the research code the reference was derived from
 tests/unit, tests/gpu     Vitest suites; tests/golden holds the reference outputs they check against
-tools/                    smoke test, benchmark, WebGPU probes, the README figures
+tools/                    the command line (cli.mjs), smoke test, benchmark, WebGPU probes, the README figures
 public/samples/           the bundled sample image
 docs/                     documentation (method, engine, file format, testing, performance, troubleshooting)
 ```

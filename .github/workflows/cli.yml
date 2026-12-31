@@ -1,0 +1,30 @@
+# The command line on Linux without a display: a real fit and render on Mesa's software Vulkan driver.
+name: Command line
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/engine/**", "src/core/**", "tools/*.mjs", "package*.json", ".github/workflows/cli.yml"]
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq mesa-vulkan-drivers imagemagick
+      - run: npm ci && npm link
+      - run: |
+          convert public/samples/AZ.PNG -crop 256x256+400+200 +repage small.png
+          otsr small.png -t turbo -s 4 -o big.png -o model.otsr
+          convert small.png ppm:- | otsr - -t turbo -s 2 -o - > pipe.png
+          otsr model.otsr -s 3 -q -o again.png
+          identify big.png pipe.png again.png
+          test "$(identify -format '%wx%h' big.png)" = 1024x1024
+          test "$(identify -format '%wx%h' again.png)" = 768x768
+          compare -metric PSNR small.png <(convert big.png -filter box -resize 256x256! png:-) null: || true

@@ -3,6 +3,7 @@
 | Document | For whom | Contents |
 |---|---|---|
 | [getting-started.md](getting-started.md) | users | running the app, the workflow, settings, limits |
+| [cli.md](cli.md) | users | the `otsr` command: no browser, no display |
 | [troubleshooting.md](troubleshooting.md) | users | WebGPU not available, wrong GPU on dual-GPU machines, memory, speed |
 | [method.md](method.md) | everyone | the model, the optimal-transport initialisation, the fit, the edge pass |
 | [engine.md](engine.md) | developers | the WebGPU pipeline: buffers, kernels, gradients, capacity handling, numerics |
