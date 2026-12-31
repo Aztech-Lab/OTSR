@@ -7,13 +7,13 @@ OTSR implements the method of
 > Accepted to [AINIME (AI for Animation)](https://mv-lab.github.io/ainime/), workshop at [WACV 2027](https://wacv.thecvf.com/Conferences/2027). arXiv:2612.44289.
 
 ```bibtex
-@inproceedings{wang2027efficient,
-  title     = {Efficient Gaussian Image Initialization with Optimal Transport},
-  author    = {Wang, Hao and Bastola, Ashish and Li, Xin and Zhou, Chaoyi and Liu, Xi and
-               Wang, Run and Wang, Nanxiang and Jiang, Qian and Huang, Siyu and Wang, Yalin},
-  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
-  month     = {January},
-  year      = {2027}
+@InProceedings{Wang_2027_WACV,
+    author    = {Wang, Hao and Bastola, Ashish and Li, Xin and Zhou, Chaoyi and Liu, Xi and Wang, Run and Wang, Nanxiang and Jiang, Qian and Huang, Siyu and Wang, Yalin},
+    title     = {Efficient Gaussian Image Initialization with Optimal Transport},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+    month     = {January},
+    year      = {2027},
+    pages     = {1878-1887}
 }
 ```
 

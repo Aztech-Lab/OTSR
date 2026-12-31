@@ -28,6 +28,8 @@ preferred-citation:
     name: "AINIME: AI for Animation, Workshop at WACV 2027"
   year: 2027
   month: 1
+  start: 1878
+  end: 1887
   url: "https://arxiv.org/abs/2612.44289"
   identifiers:
     - type: other
