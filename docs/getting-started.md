@@ -11,22 +11,19 @@
 
 ## Running the app
 
-**Prebuilt (`dist/` folder present)**
-
-- Windows: double-click `serve.bat`. It needs [Node.js](https://nodejs.org) 20 or newer; it starts a local server
-  on `http://127.0.0.1:8787/` and opens the browser. Closing the window stops the server.
-- Any system with Node.js: `node tools/serve.mjs` (add `--port=9000` to change the port, `--no-open` to not open a
-  browser).
-- Any system with Python: `python -m http.server -d dist 8787`, then open `http://localhost:8787/`.
-- Any static web host (GitHub Pages, nginx, …): publish the `dist/` folder as is; all paths are relative.
+**On the web** — open [aztech-lab.github.io/OTSR](https://aztech-lab.github.io/OTSR/). Nothing to download, nothing to
+install; the images stay on your machine.
 
 **From source**
 
 ```bash
 npm install
 npm run build        # writes dist/
-npm run serve        # or: npm run dev for a live-reload development server
+npm run preview      # or: npm run dev for a live-reload development server
 ```
+
+To host it yourself, publish the `dist/` folder on any static web host (GitHub Pages, nginx, …) as it is; all paths are
+relative.
 
 ## Two modes
 

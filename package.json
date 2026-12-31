@@ -12,7 +12,6 @@
     "dev": "vite",
     "build": "npm run typecheck && vite build && node tools/copy-docs.mjs",
     "preview": "vite preview",
-    "serve": "node tools/serve.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tests/tsconfig.json",
     "test": "vitest run --project unit",
     "test:gpu": "vitest run --project gpu",

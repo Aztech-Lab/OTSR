@@ -132,19 +132,16 @@ A 4× export of the 2048 × 2048 frame (8192 × 8192, with edges) takes 1.3 s. T
 are in [docs/performance.md](docs/performance.md); details of the app in [docs/getting-started.md](docs/getting-started.md);
 if WebGPU does not start, see [docs/troubleshooting.md](docs/troubleshooting.md) (dual-GPU laptops in particular).
 
-## Run it yourself
+## Build on it
 
-Browsers do not run WebGPU modules from `file://`, so a release build has to be served over HTTP:
-
-- Windows: double-click `serve.bat` (needs [Node.js](https://nodejs.org) 20+), or
-- any OS: `node tools/serve.mjs`, or `python -m http.server -d dist 8787`, or any static web server.
-
-To build from source:
+There is nothing to download or install to use OTSR: [the page](https://aztech-lab.github.io/OTSR/) is the whole app. The
+full source is here to study, remix and modify, under the [MIT license](LICENSE). With [Node.js](https://nodejs.org) 20+:
 
 ```bash
 npm install            # TypeScript, Vite, Vitest, Dawn's WebGPU for Node (tests), puppeteer-core (smoke test)
 npm run dev            # live-reload dev server
 npm run build          # type-check + production build into dist/ (+ docs)
+npm run preview        # looks at the build on localhost (WebGPU modules do not run from file://)
 npm test               # unit tests (CPU)
 npm run test:gpu       # kernel tests on a real GPU in Node, against the Python reference
 npm run smoke          # drives the real UI in headless Chrome (needs a build)
@@ -163,7 +160,7 @@ src/core/                 CPU-side model code: constants, OT initialisation math
 reference/otsr_ref/       Python reference implementation (PyTorch, dense, float64-capable)
 reference/upstream/       unmodified snapshot of the research code the reference was derived from
 tests/unit, tests/gpu     Vitest suites; tests/golden holds the reference outputs they check against
-tools/                    serve, smoke test, benchmark, WebGPU probes, the README figures
+tools/                    smoke test, benchmark, WebGPU probes, the README figures
 public/samples/           the bundled sample image
 docs/                     documentation (method, engine, file format, testing, performance, troubleshooting)
 ```

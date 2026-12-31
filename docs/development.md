@@ -11,7 +11,7 @@ data.
 |---|---|
 | `npm run dev` | Vite dev server with live reload |
 | `npm run build` | type-check, production build into `dist/`, copies `docs/` into `dist/docs/` |
-| `npm run serve` | serves `dist/` (what `serve.bat` runs) |
+| `npm run preview` | serves `dist/` on localhost |
 | `npm test` / `npm run test:gpu` / `npm run test:all` | unit / GPU / both |
 | `npm run smoke` | browser smoke test of `dist/` |
 | `npm run smoke:mobile` | phone / tablet layout test of `dist/` (touch emulation, four viewports, the report page) |
@@ -81,7 +81,6 @@ otsr.viewer                               // the Viewer: mode, compare, edgePx, 
 otsr.store                                // the state store (state, setPrefs)
 ```
 
-## Releasing a build for users
+## Publishing a build
 
-`npm run build` and ship the `dist/` folder together with `serve.bat` and `tools/serve.mjs` (both dependency-free),
-or publish `dist/` on any static host. The build is relative-path only, so it works from a sub-directory.
+`npm run build` and publish `dist/` on any static host; a push to `main` does this for GitHub Pages. The build is relative-path only, so it works from a sub-directory.
