@@ -8,17 +8,12 @@ OTSR implements the method of
 
 ```bibtex
 @inproceedings{wang2027efficient,
-  title         = {Efficient Gaussian Image Initialization with Optimal Transport},
-  author        = {Wang, Hao and Bastola, Ashish and Li, Xin and Zhou, Chaoyi and Liu, Xi and
-                   Wang, Run and Wang, Nanxiang and Jiang, Qian and Huang, Siyu and Wang, Yalin},
-  booktitle     = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
-  month         = jan,
-  year          = {2027},
-  note          = {To appear},
-  eprint        = {2612.44289},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2612.44289}
+  title     = {Efficient Gaussian Image Initialization with Optimal Transport},
+  author    = {Wang, Hao and Bastola, Ashish and Li, Xin and Zhou, Chaoyi and Liu, Xi and
+               Wang, Run and Wang, Nanxiang and Jiang, Qian and Huang, Siyu and Wang, Yalin},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+  month     = {January},
+  year      = {2027}
 }
 ```
 
