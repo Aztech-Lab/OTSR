@@ -7,11 +7,17 @@
 
 <br>
 
-[![Version 0.1.4](https://img.shields.io/badge/version-0.1.4-b8793c?style=flat-square)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-24261f?style=flat-square)](LICENSE) [![Runs on WebGPU](https://img.shields.io/badge/runs%20on-WebGPU-4f7a4a?style=flat-square)](https://www.w3.org/TR/webgpu/) [![Live app](https://img.shields.io/github/deployments/Aztech-Lab/OTSR/github-pages?style=flat-square&label=live%20app&color=b8793c)](https://aztech-lab.github.io/OTSR/) [![Last commit](https://img.shields.io/github/last-commit/Aztech-Lab/OTSR?style=flat-square&color=6f726a)](https://github.com/Aztech-Lab/OTSR/commits/main)
+### 📄&nbsp; [Efficient Gaussian Image Initialization with Optimal Transport](https://arxiv.org/abs/2612.44289)
+
+**Accepted to [AINIME](https://mv-lab.github.io/ainime/) at [WACV 2027](https://wacv.thecvf.com/Conferences/2027)**
+
+<sub>Hao Wang, Ashish Bastola, Xin Li, Chaoyi Zhou, Xi Liu, Run Wang, Nanxiang Wang, Qian Jiang, Siyu Huang, Yalin Wang</sub>
+
+[![arXiv 2612.44289](https://img.shields.io/badge/arXiv-2612.44289-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44289) [![AINIME at WACV 2027](https://img.shields.io/badge/AINIME%20%40%20WACV%202027-accepted-b8793c?style=flat-square)](https://mv-lab.github.io/ainime/) [![Version 0.1.4](https://img.shields.io/badge/version-0.1.4-b8793c?style=flat-square)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/license-MIT-24261f?style=flat-square)](LICENSE) [![Runs on WebGPU](https://img.shields.io/badge/runs%20on-WebGPU-4f7a4a?style=flat-square)](https://www.w3.org/TR/webgpu/) [![Live app](https://img.shields.io/github/deployments/Aztech-Lab/OTSR/github-pages?style=flat-square&label=live%20app&color=b8793c)](https://aztech-lab.github.io/OTSR/) [![Last commit](https://img.shields.io/github/last-commit/Aztech-Lab/OTSR?style=flat-square&color=6f726a)](https://github.com/Aztech-Lab/OTSR/commits/main)
 
 ### [▶&nbsp; Open OTSR — aztech-lab.github.io/OTSR](https://aztech-lab.github.io/OTSR/)
 
-**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Cite](CITATION.md)**
+**[Technical report](https://aztech-lab.github.io/OTSR/report.html)** · **[Getting started](docs/getting-started.md)** · **[The method](docs/method.md)** · **[Changelog](CHANGELOG.md)** · **[Paper](https://arxiv.org/abs/2612.44289)** · **[Cite](#citation)**
 
 </div>
 
@@ -23,8 +29,8 @@ the export all run on your own GPU through [WebGPU](https://www.w3.org/TR/webgpu
 network weights. A 2048 × 2048 anime frame becomes 419 k Gaussians in about 6 s on an RTX 4090 and can then be viewed
 or exported at 2×, 4×, 8× … with edges as sharp as the original.
 
-The method is from our workshop paper on placing Gaussians by optimal transport (see [CITATION.md](CITATION.md)); this
-repository is its self-contained, browser-side implementation, by [Aztech Labs](https://github.com/Aztech-Lab).
+The method is from our paper [*Efficient Gaussian Image Initialization with Optimal Transport*](https://arxiv.org/abs/2612.44289), accepted to
+[AINIME](https://mv-lab.github.io/ainime/) at [WACV 2027](https://wacv.thecvf.com/Conferences/2027); this repository is its self-contained, browser-side implementation, by [Aztech Labs](https://github.com/Aztech-Lab).
 
 ## How it works
 
@@ -184,6 +190,29 @@ step-by-step record of how the research code was turned into this engine (deriva
 
 The OTSR design — lab white or near-black, a copper signal, cut corners, monospaced labels — is also a skin of
 [CloudCLI-MobileUI](https://github.com/Aztech-Lab/CloudCLI-MobileUI), our phone-friendly web interface for coding agents. The figures in this README are drawn in the same design (`tools/readme-figures.py`).
+
+## Citation
+
+If OTSR or its method helps your work, please cite the paper:
+
+```bibtex
+@inproceedings{wang2027efficient,
+  title         = {Efficient Gaussian Image Initialization with Optimal Transport},
+  author        = {Wang, Hao and Bastola, Ashish and Li, Xin and Zhou, Chaoyi and Liu, Xi and
+                   Wang, Run and Wang, Nanxiang and Jiang, Qian and Huang, Siyu and Wang, Yalin},
+  booktitle     = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+  month         = jan,
+  year          = {2027},
+  note          = {To appear},
+  eprint        = {2612.44289},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.44289}
+}
+```
+
+GitHub's **Cite this repository** button in the sidebar gives the same entry in APA and BibTeX; more in
+[CITATION.md](CITATION.md).
 
 ## Acknowledgements
 

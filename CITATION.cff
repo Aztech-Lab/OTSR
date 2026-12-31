@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "OTSR: Optimal-Transport Gaussian Super-Resolution"
+message: "If you use OTSR or its method, please cite the paper below."
+type: software
+authors:
+  - name: "Aztech Labs"
+    website: "https://github.com/Aztech-Lab"
+version: 0.1.4
+license: MIT
+repository-code: "https://github.com/Aztech-Lab/OTSR"
+url: "https://aztech-lab.github.io/OTSR/"
+preferred-citation:
+  type: conference-paper
+  title: "Efficient Gaussian Image Initialization with Optimal Transport"
+  authors:
+    - {family-names: Wang, given-names: Hao}
+    - {family-names: Bastola, given-names: Ashish}
+    - {family-names: Li, given-names: Xin}
+    - {family-names: Zhou, given-names: Chaoyi}
+    - {family-names: Liu, given-names: Xi}
+    - {family-names: Wang, given-names: Run}
+    - {family-names: Wang, given-names: Nanxiang}
+    - {family-names: Jiang, given-names: Qian}
+    - {family-names: Huang, given-names: Siyu}
+    - {family-names: Wang, given-names: Yalin}
+  collection-title: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops"
+  conference:
+    name: "AINIME: AI for Animation, Workshop at WACV 2027"
+  year: 2027
+  month: 1
+  url: "https://arxiv.org/abs/2612.44289"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.44289"
+      description: "arXiv preprint"
